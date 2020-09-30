@@ -1,1 +1,1 @@
-Welcome to the mybatis-generator-gui-extension wiki!
+我认为这个工具不错，但还是有很多地方可以完善，所以Fork过来进行研究和二次开发。
