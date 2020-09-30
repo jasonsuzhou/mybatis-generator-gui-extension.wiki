@@ -1,4 +1,12 @@
-我认为这个工具不错，但还是有很多地方可以完善，所以Fork过来进行研究和二次开发。
-[新功能1](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-1---Generate-LayuiAdmin-CRUD)：我根据自己用的后台管理，写好自动生成MVC代码和页面代码的模板
+### 我认为这个工具不错，但还是有很多地方可以完善，所以Fork过来进行研究和二次开发。
+- [新功能1](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-1---Generate-LayuiAdmin-CRUD)：我根据自己用的LayuiAdmin后台管理，写好了自动生成MVC代码和页面代码的模板
 
-新功能2：自定义字段支持设置是否是可查询的字段，这样在自动化生成过程中可以生成额外的查询表单和查询逻辑代码
+- [新功能2](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-2---Customized-searched-columns)：自定义字段支持设置是否是可查询的字段，这样在自动化生成过程中可以按需生成额外的查询表单和查询逻辑代码
+
+### TODO LIST
+- 自定义字段需要支持“必填字段“的可配置
+- 自定义字段需要支持”是否需要显示在页面列表“的可配置
+- 自定义字段需要支持”是否需要显示在添加页面“的可配置
+- 自定义字段需要支持”是否需要显示在修改页面“的可配置
+- 自定义字段需要支持”是否需要显示在详情页面“的可配置
+- 自定义字段需要支持”页面元素类型“的可配置，如radio类型页面就会生成radio，checkbox类型页面就会生成checkbox
