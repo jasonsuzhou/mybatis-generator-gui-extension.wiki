@@ -3,8 +3,9 @@
 
 - [新功能2](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-2---Customized-searched-columns)：自定义字段支持设置是否是可查询的字段，这样在自动化生成过程中可以按需生成额外的查询表单和查询逻辑代码
 
+[新功能3](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-3---Customized-required-columns)：自定义字段需要支持“必填字段“的可配置
+
 ### TODO LIST
-- 自定义字段需要支持“必填字段“的可配置
 - 自定义字段需要支持”是否需要显示在页面列表“的可配置
 - 自定义字段需要支持”是否需要显示在添加页面“的可配置
 - 自定义字段需要支持”是否需要显示在修改页面“的可配置
