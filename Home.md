@@ -9,7 +9,9 @@
 
 - [新功能5](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-5---Support-who-columns)：支持对who columns的判断，在自动化生成过程中可以针对是否是who column做一些特殊的生成逻辑
 
-- [新功能6](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-6---Customized-showInList-columns)：自定义字段需要支持”是否需要显示在页面列表“的可配置
+- [新功能6](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-6---Customized-showInList-columns)：自定义字段支持”是否需要显示在页面列表“的可配置
+
+- [新功能7](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-7---Customized-editable-columns)：自定义字段支持”字段可编辑“的可配置
 
 ### TODO LIST
 - 自定义字段需要支持”是否需要显示在添加页面“的可配置
