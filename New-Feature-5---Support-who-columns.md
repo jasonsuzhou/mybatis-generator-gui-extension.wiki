@@ -3,13 +3,29 @@
 ```
 //如果有其他字段想要设置为who columns可以修改com.spawpaw.mybatis.generator.gui.entity.Column 这个类的源码
 whoColumnList.add("created_by");
-whoColumnList.add("create_by");
-whoColumnList.add("updated_by");
-whoColumnList.add("update_by");
-whoColumnList.add("createdBy");
-whoColumnList.add("createBy");
-whoColumnList.add("updatedBy");
-whoColumnList.add("updateBy");
+        whoColumnList.add("create_by");
+        whoColumnList.add("updated_by");
+        whoColumnList.add("update_by");
+        whoColumnList.add("createdBy");
+        whoColumnList.add("createBy");
+        whoColumnList.add("updatedBy");
+        whoColumnList.add("updateBy");
+        whoColumnList.add("created_time");
+        whoColumnList.add("create_time");
+        whoColumnList.add("updated_time");
+        whoColumnList.add("update_time");
+        whoColumnList.add("createdTime");
+        whoColumnList.add("createTime");
+        whoColumnList.add("updatedTime");
+        whoColumnList.add("updateTime");
+        whoColumnList.add("created_date");
+        whoColumnList.add("create_date");
+        whoColumnList.add("updated_date");
+        whoColumnList.add("update_date");
+        whoColumnList.add("createdDate");
+        whoColumnList.add("createDate");
+        whoColumnList.add("updatedDate");
+        whoColumnList.add("updateDate");
 ```
 页面模板可以通过如下代码判断某个字段是不是who column:
 
