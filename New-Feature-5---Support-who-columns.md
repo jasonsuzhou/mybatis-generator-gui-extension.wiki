@@ -1,6 +1,7 @@
-新增对who columns的判断，现在工具默认如下字段为who columns：
+新增对who columns的判断，现在工具默认支持如下字段为who columns：
 
 ```
+//如果有其他字段想要设置为who columns可以修改com.spawpaw.mybatis.generator.gui.entity.Column 这个类的源码
 whoColumnList.add("created_by");
 whoColumnList.add("create_by");
 whoColumnList.add("updated_by");
