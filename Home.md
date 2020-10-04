@@ -7,6 +7,8 @@
 
 - [新功能4](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-4---Customized-page-data-type)：自定义字段支持”页面元素类型“的可配置，如radio类型页面就会生成radio，checkbox类型页面就会生成checkbox
 
+- [新功能5](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-5---Support-who-columns)：支持对who columns的判断，在自动化生成过程中可以针对是否是who column做一些特殊的生成逻辑
+
 ### TODO LIST
 - 自定义字段需要支持”是否需要显示在页面列表“的可配置
 - 自定义字段需要支持”是否需要显示在添加页面“的可配置
