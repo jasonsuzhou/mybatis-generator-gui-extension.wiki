@@ -3,7 +3,7 @@
 
 - [新功能2](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-2---Customized-searched-columns)：自定义字段支持设置是否是可查询的字段，这样在自动化生成过程中可以按需生成额外的查询表单和查询逻辑代码
 
-- [新功能3](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-3---Customized-required-columns)：自定义字段支持“必填字段“的可配置
+- [新功能3](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-3---Customized-required-columns)：自定义字段支持“是否必填字段“的可配置
 
 - [新功能4](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-4---Customized-page-data-type)：自定义字段支持”页面元素类型“的可配置，如radio类型页面就会生成radio，checkbox类型页面就会生成checkbox
 
