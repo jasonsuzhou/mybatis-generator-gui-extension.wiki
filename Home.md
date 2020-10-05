@@ -13,7 +13,6 @@
 
 - [新功能7](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-7---Customized-editable-columns)：自定义字段支持”字段可编辑“的可配置
 
+- [新功能8](https://github.com/jasonsuzhou/mybatis-generator-gui-extension/wiki/New-Feature-8---Customized-showInAdd-columns)：自定义字段支持”是否需要显示在添加页面“的可配置 & 自定义字段支持”是否需要显示在修改页面“的可配置
+
 ### TODO LIST
-- 自定义字段需要支持”是否需要显示在添加页面“的可配置
-- 自定义字段需要支持”是否需要显示在修改页面“的可配置
-- 自定义字段需要支持”是否需要显示在详情页面“的可配置
